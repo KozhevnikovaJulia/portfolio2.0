@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/portfolio2.0/static/css/main.b4200a0b.chunk.css",
-    "main.js": "/portfolio2.0/static/js/main.d300856b.chunk.js",
-    "main.js.map": "/portfolio2.0/static/js/main.d300856b.chunk.js.map",
+    "main.css": "/portfolio2.0/static/css/main.8716be6d.chunk.css",
+    "main.js": "/portfolio2.0/static/js/main.b2584a57.chunk.js",
+    "main.js.map": "/portfolio2.0/static/js/main.b2584a57.chunk.js.map",
     "runtime-main.js": "/portfolio2.0/static/js/runtime-main.62958345.js",
     "runtime-main.js.map": "/portfolio2.0/static/js/runtime-main.62958345.js.map",
-    "static/js/2.26b55a00.chunk.js": "/portfolio2.0/static/js/2.26b55a00.chunk.js",
-    "static/js/2.26b55a00.chunk.js.map": "/portfolio2.0/static/js/2.26b55a00.chunk.js.map",
+    "static/js/2.46ec7ce6.chunk.js": "/portfolio2.0/static/js/2.46ec7ce6.chunk.js",
+    "static/js/2.46ec7ce6.chunk.js.map": "/portfolio2.0/static/js/2.46ec7ce6.chunk.js.map",
     "index.html": "/portfolio2.0/index.html",
-    "static/css/main.b4200a0b.chunk.css.map": "/portfolio2.0/static/css/main.b4200a0b.chunk.css.map",
-    "static/js/2.26b55a00.chunk.js.LICENSE.txt": "/portfolio2.0/static/js/2.26b55a00.chunk.js.LICENSE.txt",
+    "static/css/main.8716be6d.chunk.css.map": "/portfolio2.0/static/css/main.8716be6d.chunk.css.map",
+    "static/js/2.46ec7ce6.chunk.js.LICENSE.txt": "/portfolio2.0/static/js/2.46ec7ce6.chunk.js.LICENSE.txt",
     "static/media/7.683357af.jpg": "/portfolio2.0/static/media/7.683357af.jpg",
     "static/media/cv.0be203b7.pdf": "/portfolio2.0/static/media/cv.0be203b7.pdf",
     "static/media/cyrus-gomez-pYdqyf4uMUA-unsplash.984d0c72.jpg": "/portfolio2.0/static/media/cyrus-gomez-pYdqyf4uMUA-unsplash.984d0c72.jpg",
@@ -18,8 +18,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.62958345.js",
-    "static/js/2.26b55a00.chunk.js",
-    "static/css/main.b4200a0b.chunk.css",
-    "static/js/main.d300856b.chunk.js"
+    "static/js/2.46ec7ce6.chunk.js",
+    "static/css/main.8716be6d.chunk.css",
+    "static/js/main.b2584a57.chunk.js"
   ]
 }
